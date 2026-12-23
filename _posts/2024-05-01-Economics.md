@@ -30,33 +30,51 @@ Incentives: Consumer choices reveals their demand to producers via prices
 ```
 
 ### Types of Resources
-The 4 factors of production:
+- The 4 factors of production are
 ```mermaid
-flowchart LR
-    %% 4 Main Factor Boxes
-    LAND["<b>Land (Natural Resources)</b>"]
-    LABOR["<b>Labor (L)</b>"]
-    CAPITAL["<b>Capital (K)</b>"]
-    ENT["<b>Entrepreneur</b>"]
+flowchart TD
+    %% Column 1: Land
+    subgraph C1 [ ]
+        direction TB
+        LAND["<b>Land (Natural Resources)</b>"]
+    end
 
-    %% Capital Description Box
-    CAP_DESC["- Physical Capital (machinery)<br>- Human Capital (Skill, Knowledge)"]
+    %% Column 2: Labor
+    subgraph C2 [ ]
+        direction TB
+        LABOR["<b>Labor (L)</b>"]
+    end
 
-    %% Arrange horizontally in a row with NO arrows (invisible links)
-    LAND ~~~ LABOR ~~~ CAPITAL ~~~ ENT
+    %% Column 3: Capital + Description directly below it
+    subgraph C3 [ ]
+        direction TB
+        CAPITAL["<b>Capital (K)</b>"]
+        CAP_DESC["- Physical Capital (machinery)<br>- Human Capital (Skill, Knowledge)"]
+        CAPITAL ~~~ CAP_DESC
+    end
 
-    %% Place description directly underneath Capital
-    CAPITAL ~~~ CAP_DESC
+    %% Column 4: Entrepreneur
+    subgraph C4 [ ]
+        direction TB
+        ENT["<b>Entrepreneur</b>"]
+    end
 
-    %% Custom Colors
+    %% Hide the outer subgraph frames so only your 4 colored boxes show
+    style C1 fill:none,stroke:none
+    style C2 fill:none,stroke:none
+    style C3 fill:none,stroke:none
+    style C4 fill:none,stroke:none
+
+    %% Custom Box Colors
     style LAND fill:#d1e7dd,stroke:#198754,color:#000,stroke-width:2px
     style LABOR fill:#842029,stroke:#58151c,color:#fff,stroke-width:2px
     style CAPITAL fill:#cfe2ff,stroke:#0d6efd,color:#000,stroke-width:2px
     style ENT fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 
-    %% Clean dashed/subtle styling for the description box below Capital
+    %% Subtle dashed box for Capital's description
     style CAP_DESC fill:#f8f9fa,stroke:#0d6efd,stroke-dasharray: 4 4,color:#000,text-align:left
 ```
+
 
 
 ### Circular Flow Model
