@@ -128,7 +128,6 @@ flowchart TD
         EP ~~~ IC ~~~ EC2
     end
 
-   
     subgraph ACCT["<b>Accounting (Total Revenue)</b>"]
         direction TB
         AP["<br><b>Accounting Profits</b><br><br><br>"]
@@ -164,9 +163,11 @@ flowchart TD
 1. <span style="color: blue;">Expenditure Approach</span>: sum up all spending
 
 $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
+
 2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
 $$\mathrm{GDP } = \mathrm{{\color{Green} Rental}  \ Income } + \mathrm{{\color{Brown} Labor} \ Income} + \mathrm{{\color{Violet} Interest} \ Income}  + {\color{Purple}\mathrm{Profit} } $$
+
 3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
 
