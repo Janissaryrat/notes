@@ -119,8 +119,7 @@ flowchart TD
 # Macroeconomics
 
 ## Economic Indicators
-## AD-AS and Aggregate Economy
+## AD-AS Model
 ## Financial Sector
-## Policy Impacts
-## IS-LM and Keynesian Approach
-## International Economy
+## IS-LM Model
+## International Transactions
