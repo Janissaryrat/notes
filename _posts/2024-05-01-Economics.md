@@ -83,7 +83,7 @@ Incentives: Consumer choices reveals their demand to producers via prices
 
 
 
-### Circular Flow Model
+### Circular Flow Model: Basics
 ```mermaid
 flowchart TD
     %% 4 Nodes
@@ -118,6 +118,9 @@ flowchart TD
 ```
 
 ## Consumer Choice
+### Marginal Analysis
+### Indifference Curve
+### Substitution & Income Effect
 ## Product Market: Basics
 ## Cost and Production
 
