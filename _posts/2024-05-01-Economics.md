@@ -169,11 +169,17 @@ flowchart TD
 ### Public Good
 - **Rival** - consumption of one reduces utility of others.
 - **Exclusionary** - ability to exclude people from enjoying utility/benefit.
+
 ||Excludable|Non-Excludable|
 |:-:|:-:|:-:|
 |**Rivas**|<span style="color: lightblue;">**Private Goods**</span>|**Common Goods** (Public land, Congested Parks)|
 |**Non-Rival**|**Club Goods**(Social Security)|<span style="color: orange;">**Public Goods**</span>(Public Educatin, Streetlight)|
-- **Free Rider Problem**: Free Riders prevents firms from earning profit, resulting in underproduction of public goods&services
+- **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
+
+> ##### Solution
+> New ways to punish free-riders
+> Government provide Public Goods (fund via tax)
+> Assign Property Rights (Coase Theorem)
 
 # Macroeconomics
 
