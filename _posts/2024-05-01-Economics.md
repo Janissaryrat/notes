@@ -184,8 +184,9 @@ flowchart TD
 
 > ##### Solution
 >
-> Currently, Kramdown uses double dollar sign delimiters for inline and display math:
-> [https://kramdown.gettalong.org/syntax.html#math-blocks](https://kramdown.gettalong.org/syntax.html#math-blocks).
+> • New ways to punish free-riders
+> Government provide Public Hoods (fund via tax)
+> Assign Property Rights (Coase Theorem)
 {: .block-tip }
 
 # Macroeconomics
