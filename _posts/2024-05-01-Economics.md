@@ -184,9 +184,8 @@ flowchart TD
 
 > ##### Solution
 >
-> New ways to punish free-riders
-> / Government provide Public Hoods (fund via tax)
-> / Assign Property Rights (Coase Theorem)
+> 1. New ways to punish free-riders
+> 2. Government provide Public Hoods (fund via tax)
 {: .block-tip }
 
 # Macroeconomics
