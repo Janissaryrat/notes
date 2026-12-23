@@ -6,4 +6,4 @@ category: Jekyll
 layout: post
 ---
 
-- “*Deor*, *Tier*, *Cerf*, *Cervus*” ———The Dialectics of Deer
+ “*Deor*, *Tier*, *Cerf*, *Cervus*” ———The Dialectics of Deer
