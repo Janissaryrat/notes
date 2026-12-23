@@ -166,12 +166,14 @@ flowchart TD
 ## Imperfect Competition
 ## Factor Market
 ## Market Failure
-Instances when market equilibrium does not result in social optimal efficiency.
 ### Public Good
+- **Rival** - consumption of one reduces utility of others.
+- **Exclusionary** - ability to exclude people from enjoying utility/benefit.
 ||Excludable|Non-Excludable|
 |:-:|:-:|:-:|
 |**Rivas**|<span style="color: lightblue;">**Private Goods**</span>|**Common Goods** (Public land, Congested Parks)|
 |**Non-Rival**|**Club Goods**(Social Security)|<span style="color: orange;">**Public Goods**</span>(Public Educatin, Streetlight)|
+- **Free Rider Problem**: Free Riders prevents firms from earning profit, resulting in underproduction of public goods&services
 
 # Macroeconomics
 
