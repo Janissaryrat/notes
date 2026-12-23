@@ -21,6 +21,8 @@ An Introduction
 
 ### Price Mechanism
 > In market economy, market price efficiently allocates resources.
+
+
 ```
 Rationing: Price rations scare resources (Shortage and Surplus)
 Signaling: Price signals where resources are needed
