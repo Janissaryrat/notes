@@ -187,15 +187,15 @@ flowchart TD
 ## Economic Indicators
 ### GDP
 - **GDP**, or Gross Domestic Product, assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
-- <span style="color: blue;">Expenditure Approach</span>: sum up all spending
+1. <span style="color: blue;">Expenditure Approach</span>: sum up all spending
 
    $$ \mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx $$
 
-- <span style="color: lightred;">Income Approach</span>: sum up all income
+2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
 $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
 
-- <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
+3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
 
 
