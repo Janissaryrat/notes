@@ -122,7 +122,10 @@ flowchart TD
 
 ### GDP
 - **GDP**, or Gross Domestic Product, assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
-1. <span style="color: blue;">Expenditure Approach</span>:
+1. <span style="color: red;">Expenditure Approach</span>:
+
+You can also use hex codes for <span style="color: #2ecc71;">custom green text</span>.
+
 
 $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
