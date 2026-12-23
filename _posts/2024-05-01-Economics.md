@@ -193,7 +193,7 @@ flowchart TD
 
 2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
-$$mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
+$$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
 
 3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
