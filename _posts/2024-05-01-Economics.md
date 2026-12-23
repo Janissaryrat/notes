@@ -189,11 +189,11 @@ flowchart TD
 - **GDP**, or Gross Domestic Product, assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
 1. <span style="color: blue;">Expenditure Approach</span>: sum up all spending
 
-$$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
+   $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
 2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
-$$\mathrm{GDP} = {\color{Green}\mathrm{Rental\ Income}} + {\color{Brown}\mathrm{Labor\ Income}} + {\color{Violet}\mathrm{Interest\ Income}} + {\color{Purple}\mathrm{Profit}}$$
+   $$\mathrm{GDP} = {\color{Green}\mathrm{Rental\ Income}} + {\color{Brown}\mathrm{Labor\ Income}} + {\color{Violet}\mathrm{Interest\ Income}} + {\color{Purple}\mathrm{Profit}}$$
 
 3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
