@@ -163,12 +163,15 @@ flowchart TD
 ### Long Run Cost
 ### Perfect Competitio
 
-
-
 ## Imperfect Competition
 ## Factor Market
 ## Market Failure
-
+Instances when market equilibrium does not result in social optimal efficiency.
+### Public Good
+||Excludable|Non-Excludable|
+|:-:|:-:|:-:|
+|Rivas|**Private Goods**|**Common Goods**|
+|Non-Rival|**Club Goods**| **Public Goods** |
 
 # Macroeconomics
 
