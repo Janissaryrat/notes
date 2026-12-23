@@ -14,13 +14,13 @@ An Introduction
 ## The Basics
 ### Scarcity
 - **Scarcity** describes the inherent contradiction between unlimited wants and limited resources.
+- We use **Opportunity Cost** to describe the next best option that is loss as trade-off of a choice.
 - On top of this, we may raise the 3 questions that all economic body needs to answer:
 1. What to produce
 2. How to produce
 3. Who consumes
 
 > In market economy, we rely on **market institutions** to determine the above questions (but there can be government intervention)
-- We use **Opportunity Cost** to describe the next best option that is loss as trade-off of a choice
 
 ### Types of Resources
 - The 4 factors of production are
