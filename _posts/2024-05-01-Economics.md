@@ -118,9 +118,7 @@ Accounting and Economic Profits
 
 ```mermaid
 flowchart TD
-    %% Declared in reverse order (Right column first, Left column second) so Accounting appears on the Left and Economics on the Right
-
-    %% Right Column: Economics View of Total Revenue
+    %% Right Column: Economics View of Total Revenue (3 stacked boxes)
     subgraph ECON["<b>Economics (Total Revenue)</b>"]
         direction TB
         EP["<b>Economic Profits</b>"]
@@ -129,10 +127,10 @@ flowchart TD
         EP ~~~ IC ~~~ EC2
     end
 
-    %% Left Column: Accounting View of Total Revenue
+    %% Left Column: Accounting View of Total Revenue (2 stacked boxes, padded to match height)
     subgraph ACCT["<b>Accounting (Total Revenue)</b>"]
         direction TB
-        AP["<b>Accounting Profits</b>"]
+        AP["<br><b>Accounting Profits</b><br><br><br>"]
         EC1["<b>Explicit Costs</b><br>(Accounting Costs)"]
         AP ~~~ EC1
     end
@@ -141,13 +139,14 @@ flowchart TD
     style ACCT fill:#f8f9fa,stroke:#6c757d,stroke-width:2px,color:#000
     style ECON fill:#f8f9fa,stroke:#6c757d,stroke-width:2px,color:#000
 
-    %% Match the original color scheme (Yellow Profits, Light Green Implicit Costs, Teal Explicit Costs)
-    style AP fill:#fff3cd,stroke:#ffc107,stroke-width:2px,color:#000
-    style EP fill:#fff3cd,stroke:#ffc107,stroke-width:2px,color:#000
-    style IC fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
-    style EC1 fill:#a3cfbb,stroke:#0f5132,stroke-width:2px,color:#000
-    style EC2 fill:#a3cfbb,stroke:#0f5132,stroke-width:2px,color:#000
+    %% Custom Colors: Purple Profits, Light Red Implicit Costs, Darker Red Explicit Costs
+    style AP fill:#e2d9f3,stroke:#6f42c1,stroke-width:2px,color:#000
+    style EP fill:#e2d9f3,stroke:#6f42c1,stroke-width:2px,color:#000
+    style IC fill:#f8d7da,stroke:#dc3545,stroke-width:2px,color:#000
+    style EC1 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
+    style EC2 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
 ```
+
 
 
 ## Market Structures
