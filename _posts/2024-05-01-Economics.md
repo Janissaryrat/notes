@@ -113,8 +113,8 @@ flowchart TD
 ## Cost and Production
 
 ### Short Run Costs
-
-Accounting and Economic Profits
+- <span style="color: lightred;">**Implicit Cost**</span> refers to Opportunity Cost of not employing a resource to its next best option.
+- Consider the difference between **Accounting Profit** (Total Revenue - Explicit Cost), and **Economic Profits** (Total Revenue - Explicit Cost - Implicit Cost). An Economic Profit of 0 is **Normal Profit** (minimum return to sustain current use), and there’s no incentive to reallocate (as amount earned = return they could earn elsewhere).
 
 ```mermaid
 flowchart TD
