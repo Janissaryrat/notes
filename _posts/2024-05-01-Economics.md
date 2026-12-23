@@ -92,7 +92,7 @@ flowchart TD
     P[<b>Producer / Firms</b>]
     FM[<b>Factor Market</b>]
 
-    %% Invisible vertical spine to lock Top & Bottom into exact alignment
+    %% exact alignment
     PM ~~~ FM
 
     %% Double-sided arrows around the perimeter
@@ -101,7 +101,7 @@ flowchart TD
     C <-->|Income / Land, Labor, Capital| FM
     P <-->|Wages, Rent, Profit / Factors| FM
 
-    %% Custom Box Colors (Blue Consumer, Red Producer, Gray Markets)
+    %% Blue Consumer, Red Producer, Gray Markets
     style C fill:#cfe2ff,stroke:#0d6efd,color:#000,stroke-width:2px
     style P fill:#f8d7da,stroke:#dc3545,color:#000,stroke-width:2px
     style PM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
@@ -119,7 +119,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    %% Right Column: Economics View of Total Revenue (3 stacked boxes)
+   
     subgraph ECON["<b>Economics (Total Revenue)</b>"]
         direction TB
         EP["<b>Economic Profits</b>"]
@@ -128,7 +128,7 @@ flowchart TD
         EP ~~~ IC ~~~ EC2
     end
 
-    %% Left Column: Accounting View of Total Revenue (2 stacked boxes, padded to match height)
+   
     subgraph ACCT["<b>Accounting (Total Revenue)</b>"]
         direction TB
         AP["<br><b>Accounting Profits</b><br><br><br>"]
