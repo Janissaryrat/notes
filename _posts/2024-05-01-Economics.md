@@ -38,7 +38,7 @@ flowchart TD
     subgraph C3[" "]
         direction TB
         CAPITAL["<b>Capital (K)</b>"]
-        CAP_DESC["- Physical Capital (machinery)<br>- Human Capital (Skill, Knowledge)"]
+        CAP_DESC["- Physical Capital (machinery)<br>- Human Capital (skill, knowledge)"]
         CAPITAL ~~~ CAP_DESC
     end
 
