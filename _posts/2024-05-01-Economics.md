@@ -26,7 +26,8 @@ Rationing: Price rations scare resources (Shortage and Surplus)
 Signaling: Price signals where resources are needed
 Incentives: Consumer choices reveals their demand to producers via prices
 ```
-### Circular Flow Model```mermaid
+### Circular Flow Model
+```mermaid
 flowchart TD
     GM[<b>Goods Market</b>]
     FM[<b>Factor Market</b>]
