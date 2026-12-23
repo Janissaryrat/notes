@@ -22,9 +22,9 @@ An Introduction
 ### Price Mechanism
 > In market economy, market price efficiently allocates resources.
 ```
-$Rationing$: Price rations scare resources (Shortage and Surplus)
-$Signaling$: Price signals where resources are needed
-$Incentives$:
+Rationing: Price rations scare resources (Shortage and Surplus)
+Signaling: Price signals where resources are needed
+Incentives: Consumer choices reveals their demand to producers via prices
 ```
 ### Circular Flow Model
 
