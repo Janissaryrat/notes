@@ -119,6 +119,9 @@ flowchart TD
 # Macroeconomics
 
 ## Economic Indicators
+
+### GDP
+- **GDP**, or Gross Domestic Product, assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year).
 ## AD-AS Model
 ## Financial Sector
 ## IS-LM Model
