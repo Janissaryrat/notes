@@ -76,9 +76,9 @@ flowchart TD
 
 
 ```
-Rationing: Price rations scare resources (Shortage and Surplus)
-Signaling: Price signals where resources are needed
-Incentives: Consumer choices reveals their demand to producers via prices
+**Rationing**: Price rations scare resources (Shortage and Surplus)
+**Signaling**: Price signals where resources are needed
+**Incentives**: Consumer choices reveals their demand to producers via prices
 ```
 
 
@@ -177,9 +177,9 @@ flowchart TD
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
 
 > ##### Solution
-> New ways to punish free-riders
-> Government provide Public Goods (fund via tax)
-> Assign Property Rights (Coase Theorem)
+> 1. New ways to punish free-riders
+> 2. Government provide Public Goods (fund via tax)
+> 3. Assign Property Rights (Coase Theorem)
 
 # Macroeconomics
 
