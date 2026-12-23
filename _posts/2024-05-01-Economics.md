@@ -99,7 +99,7 @@ flowchart TD
     PM <-->|Spending / Goods & Services| C
     PM <-->|Revenue / Goods & Services| P
     C <-->|Income / Land, Labor, Capital| FM
-    P <-->|Wages, Rent, Profit / Factoes| FM
+    P <-->|Wages, Rent, Profit / Factors| FM
 
     %% Custom Box Colors (Blue Consumer, Red Producer, Gray Markets)
     style C fill:#cfe2ff,stroke:#0d6efd,color:#000,stroke-width:2px
