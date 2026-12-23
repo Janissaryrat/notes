@@ -166,6 +166,8 @@ flowchart TD
 ## Imperfect Competition
 ## Factor Market
 ## Market Failure
+
+### Externality
 ### Public Good
 - **Rival** - consumption of one reduces utility of others.
 - **Exclusionary** - ability to exclude people from enjoying utility/benefit.
