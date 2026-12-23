@@ -111,6 +111,45 @@ flowchart TD
 ## Consumer Choice
 ## Product Market: Basics
 ## Cost and Production
+
+### Short Run Costs
+
+Accounting and Economic Profits
+
+```mermaid
+flowchart TD
+    %% Declared in reverse order (Right column first, Left column second) so Accounting appears on the Left and Economics on the Right
+
+    %% Right Column: Economics View of Total Revenue
+    subgraph ECON["<b>Economics (Total Revenue)</b>"]
+        direction TB
+        EP["<b>Economic Profits</b>"]
+        IC["<b>Implicit Costs</b>"]
+        EC2["<b>Explicit Costs</b><br>(Accounting Costs)"]
+        EP ~~~ IC ~~~ EC2
+    end
+
+    %% Left Column: Accounting View of Total Revenue
+    subgraph ACCT["<b>Accounting (Total Revenue)</b>"]
+        direction TB
+        AP["<b>Accounting Profits</b>"]
+        EC1["<b>Explicit Costs</b><br>(Accounting Costs)"]
+        AP ~~~ EC1
+    end
+
+    %% Style the outer Total Revenue containers
+    style ACCT fill:#f8f9fa,stroke:#6c757d,stroke-width:2px,color:#000
+    style ECON fill:#f8f9fa,stroke:#6c757d,stroke-width:2px,color:#000
+
+    %% Match the original color scheme (Yellow Profits, Light Green Implicit Costs, Teal Explicit Costs)
+    style AP fill:#fff3cd,stroke:#ffc107,stroke-width:2px,color:#000
+    style EP fill:#fff3cd,stroke:#ffc107,stroke-width:2px,color:#000
+    style IC fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
+    style EC1 fill:#a3cfbb,stroke:#0f5132,stroke-width:2px,color:#000
+    style EC2 fill:#a3cfbb,stroke:#0f5132,stroke-width:2px,color:#000
+```
+
+
 ## Market Structures
 ## Factor Markets
 ## Market Failure
