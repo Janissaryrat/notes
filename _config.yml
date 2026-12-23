@@ -1,16 +1,16 @@
 # Configurations
-title:            Jekyll Gitbook
-longtitle:        Jekyll Gitbook
-author:           HE Tao
-email:            sighingnow@gmail.com
+title:            Note Archives
+longtitle:        
+author:           Acacium
+email:            
 description: >
-  Build Jekyll site with the GitBook style.
+  This is an archive to host miscellaneous notes
 
 version:          1.0
 gitbook_version:  3.2.3
 
-url:              'https://sighingnow.github.io'
-baseurl:          '/jekyll-gitbook'
+url:              'https://Janissaryrat.github.io'
+baseurl:          '/notes'
 rss:              RSS
 
 # bootstrap: use the remote theme for the site itself
