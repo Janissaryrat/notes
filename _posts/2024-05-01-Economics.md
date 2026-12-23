@@ -177,12 +177,6 @@ flowchart TD
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
 
 > ##### Solution
-> 
-> 1. New ways to punish free-riders
-> 2. Government provide Public Goods (fund via tax)
-> 3. Assign Property Rights (Coase Theorem)
-
-> ##### Solution
 >
 > 1. New ways to punish free-riders
 > 2. Government provide Public Hoods (fund via tax)
@@ -199,9 +193,7 @@ $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
 2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
-{% raw %}
-$$\mathrm{GDP } = \mathrm{{\color{Green} Rental}  \ Income } + \mathrm{{\color{Brown} Labor} \ Income} + \mathrm{{\color{Violet} Interest} \ Income}  + {\color{Purple}\mathrm{Profit} } $$
-{% endraw %}
+$$\mathrm{GDP} = {\color{Green}\mathrm{Rental\ Income}} + {\color{Brown}\mathrm{Labor\ Income}} + {\color{Violet}\mathrm{Interest\ Income}} + {\color{Purple}\mathrm{Profit}}$$
 
 3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
