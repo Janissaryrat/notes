@@ -76,9 +76,9 @@ flowchart TD
 
 
 ```
-**Rationing**: Price rations scare resources (Shortage and Surplus)
-**Signaling**: Price signals where resources are needed
-**Incentives**: Consumer choices reveals their demand to producers via prices
+Rationing: Price rations scare resources (Shortage and Surplus)
+Signaling: Price signals where resources are needed
+Incentives: Consumer choices reveals their demand to producers via prices
 ```
 
 
