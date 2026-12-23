@@ -9,7 +9,7 @@ cover: /notes/assets/images/经济封面.jpeg
 An Introduction
 
 # Microeconomics
-- Note it is important to mark the distinction between **Positive** Economics (factually describes the situation) and **Normative** Economics (provide prescriptive value judgements to policy or actions).
+- Note it is important to draw the distinction between **Positive** Economics (factual descriptive grasp of the situation) and **Normative** Economics (provide prescriptive value judgements to policy or actions).
 
 ## The Basics
 ### Scarcity
