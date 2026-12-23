@@ -59,7 +59,6 @@ flowchart TD
     style C3 fill:none,stroke:none
     style C4 fill:none,stroke:none
 
-    %% Custom Box Colors
     style LAND fill:#d1e7dd,stroke:#198754,color:#000,stroke-width:2px
     style LABOR fill:#842029,stroke:#58151c,color:#fff,stroke-width:2px
     style CAPITAL fill:#cfe2ff,stroke:#0d6efd,color:#000,stroke-width:2px
@@ -106,6 +105,15 @@ flowchart TD
     style P fill:#f8d7da,stroke:#dc3545,color:#000,stroke-width:2px
     style PM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
     style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
+```
+### PPC
+- **PPP** (Production Possibility Curve, or Frontier) illustrates the trade-off between 2 choices caused by resource constraints (**Scarcity**).
+
+- Assumptions:
+```
+1 - Economy only produces 2 goods
+2 - Land, L, K, Technology is fixed in time period
+3 - All resources are used to produce
 ```
 
 ## Consumer Choice
