@@ -6,4 +6,4 @@ category: Jekyll
 layout: post
 ---
 
-This is an about page for "others" in the collections.
+- “*Deor*, *Tier*, *Cerf*, *Cervus*” ———The Dialectics of Deer
