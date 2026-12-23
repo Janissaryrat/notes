@@ -20,6 +20,7 @@ An Introduction
 3. Who consumes
 
 > In market economy, we rely on **market institutions** to determine the above questions (but there can be government intervention)
+- We use **Opportunity Cost** to describe the next best option that is loss as trade-off of a choice
 
 ### Types of Resources
 - The 4 factors of production are
