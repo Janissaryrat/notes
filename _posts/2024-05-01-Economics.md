@@ -51,8 +51,19 @@ flowchart TD
     style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 ```
 
-
-
+## Consumer Choice
+## Product Market: Basics
+## Cost and Production
+## Market Structures
+## Factor Markets
+## Market Failure
 
 
 # Macroeconomics
+
+## Economic Indicators
+## AD-AS and Aggregate Economy
+## Financial Sector
+## Policy Impacts
+## IS-LM and Keynesian Approach
+## International Economy
