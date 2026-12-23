@@ -177,9 +177,16 @@ flowchart TD
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
 
 > ##### Solution
+> 
 > 1. New ways to punish free-riders
 > 2. Government provide Public Goods (fund via tax)
 > 3. Assign Property Rights (Coase Theorem)
+
+> ##### Solution
+>
+> Currently, Kramdown uses double dollar sign delimiters for inline and display math:
+> [https://kramdown.gettalong.org/syntax.html#math-blocks](https://kramdown.gettalong.org/syntax.html#math-blocks).
+{: .block-tip }
 
 # Macroeconomics
 
