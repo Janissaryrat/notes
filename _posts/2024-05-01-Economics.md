@@ -149,8 +149,8 @@ flowchart TD
 
 
 
-## Market Structures
-## Factor Markets
+## Imperfect Competition
+## Factor Market
 ## Market Failure
 
 
