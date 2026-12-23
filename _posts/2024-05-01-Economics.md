@@ -191,7 +191,9 @@ $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
 2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
+{% raw %}
 $$\mathrm{GDP } = \mathrm{{\color{Green} Rental}  \ Income } + \mathrm{{\color{Brown} Labor} \ Income} + \mathrm{{\color{Violet} Interest} \ Income}  + {\color{Purple}\mathrm{Profit} } $$
+{% endraw %}
 
 3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
