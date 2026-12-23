@@ -123,7 +123,7 @@ flowchart TD
 ### Substitution & Income Effect
 ## Product Market: Basics
 ## Cost and Production
-
+### Isoquant Curve
 ### Short Run Costs
 - <span style="color: lightred;">**Implicit Cost**</span> refers to Opportunity Cost of not employing a resource to its next best option.
 - Consider the difference between **Accounting Profit** (Total Revenue - Explicit Cost), and **Economic Profits** (Total Revenue - Explicit Cost - Implicit Cost).
@@ -159,7 +159,8 @@ flowchart TD
     style EC1 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
     style EC2 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
 ```
-
+### Long Run Cost
+### Perfect Competitio
 
 
 
