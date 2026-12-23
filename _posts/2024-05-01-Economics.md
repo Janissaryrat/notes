@@ -127,7 +127,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-   
+    %% Right Column: Economics View of Total Revenue (3 stacked boxes)
     subgraph ECON["<b>Economics (Total Revenue)</b>"]
         direction TB
         EP["<b>Economic Profits</b>"]
@@ -136,6 +136,7 @@ flowchart TD
         EP ~~~ IC ~~~ EC2
     end
 
+    %% Left Column: Accounting View of Total Revenue (2 stacked boxes, padded to match height)
     subgraph ACCT["<b>Accounting (Total Revenue)</b>"]
         direction TB
         AP["<br><b>Accounting Profits</b><br><br><br>"]
@@ -154,6 +155,7 @@ flowchart TD
     style EC1 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
     style EC2 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
 ```
+
 
 
 
