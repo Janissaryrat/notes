@@ -70,3 +70,12 @@
     {%- endif -%}
 
 {%- endif -%}
+
+<script type="module">
+  import mermaid from 'https://jsdelivr.net';
+  mermaid.initialize({ startOnLoad: false });
+  await mermaid.run({
+    querySelector: 'code.language-mermaid',
+  });
+</script>
+
