@@ -11,7 +11,7 @@ An Introduction
 # Microeconomics
 - Note it is important to mark the distinction between $$Positive$$ Economics (describes the situation) and $$Normative$$ Economics (provide prescriptive claims to policy or actions).
 
-## The Basic
+## The Basics
 ### Scarcity
 - $Scarcity$ describes the inherent contradiction between unlimited wants and limited resources.
 - On top of this, we may raise the 3 questions that all economic body needs to answer:
@@ -19,6 +19,13 @@ An Introduction
 2. How to produce
 3. Who consumes
 
+### Price Mechanism
+> In market economy, market price allocates the market resources.
+‘’’
+Rationing
+‘’’
+
+### Circular Flow Model
 
 
 # Macroeconomics
