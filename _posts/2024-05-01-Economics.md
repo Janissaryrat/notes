@@ -117,11 +117,12 @@ flowchart TD
 3 - All resources are used to produce
 ```
 
+
+## Product Market: Basics
 ## Consumer Choice
 ### Marginal Analysis
 ### Indifference Curve
 ### Substitution & Income Effect
-## Product Market: Basics
 ## Cost and Production
 ### Isoquant Curve
 ### Short Run Costs
