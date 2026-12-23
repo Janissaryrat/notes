@@ -161,11 +161,9 @@ flowchart TD
 ```
 ### Long Run Cost
 ### Perfect Competitio
-
 ## Imperfect Competition
 ## Factor Market
 ## Market Failure
-
 ### Externality
 ### Public Good
 - **Rival** - consumption of one reduces utility of others.
@@ -185,7 +183,6 @@ flowchart TD
 # Macroeconomics
 
 ## Economic Indicators
-
 ### GDP
 - **GDP**, or Gross Domestic Product, assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
 1. <span style="color: blue;">Expenditure Approach</span>: sum up all spending
