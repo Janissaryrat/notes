@@ -14,5 +14,11 @@ An Introduction
 ## The Basic
 ### Scarcity
 - $Scarcity$ describes the inherent contradiction between unlimited wants and limited resources.
+- On top of this, we may raise the 3 questions that all economic body needs to answer:
+1. What to produce
+2. How to produce
+3. Who consumes
+
+
 
 # Macroeconomics
