@@ -172,7 +172,7 @@ flowchart TD
 | |Excludable|Non-Excludable|
 |:-:|:-:|:-:|
 |**Rival** | <span style="color: lightblue;">**Private Goods**</span> | **Common Goods** (Public land, Congested Parks)|
-|**Non-Rival** |**Club Goods**(Social Security)|<span style="color: orange;">**Public Goods**</span>(Public Educatin, Streetlight)|
+|**Non-Rival** |**Club Goods** (Social Security)|<span style="color: orange;">**Public Goods**</span> (Public Educatin, Streetlight)|
 
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
 
@@ -199,9 +199,7 @@ $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
 2. <span style="color: lightred;">Income Approach</span>: sum up all income
 
-{% raw %}
 $$\mathrm{GDP } = \mathrm{{\color{Green} Rental}  \ Income } + \mathrm{{\color{Brown} Labor} \ Income} + \mathrm{{\color{Violet} Interest} \ Income}  + {\color{Purple}\mathrm{Profit} } $$
-{% endraw %}
 
 3. <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
