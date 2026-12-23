@@ -29,32 +29,23 @@ Incentives: Consumer choices reveals their demand to producers via prices
 ### Circular Flow Model
 ```mermaid
 flowchart TD
-    GM[<b>Goods Market</b>]
-    FM[<b>Factor Market</b>]
-    P[<b>Producer / Firms</b>]
+    %% Top, Left, Right, Bottom Layout
+    PM[<b>Product Market</b>]
     C[<b>Consumer / Households</b>]
+    P[<b>Producer / Firms</b>]
+    FM[<b>Factor Market</b>]
 
-    %% Money Flow (Links 0 to 3)
-    C -->|Consumer Spending \$| GM
-    GM -->|Revenue \$| P
-    P -->|Wages, Rent, Profit \$| FM
-    FM -->|Income \$| C
+    %% Double-sided arrows connecting the 4 sectors
+    C <-->|Spending \$ / Goods & Services| PM
+    PM <-->|Revenue \$ / Goods & Services| P
+    P <-->|Wages, Rent, Profit \$ / Factors of Production| FM
+    FM <-->|Income \$ / Land, Labor, Capital| C
 
-    %% Real Flow (Links 4 to 7)
-    P -.->|Goods & Services| GM
-    GM -.->|Goods & Services| C
-    C -.->|Land, Labor, Capital| FM
-    FM -.->|Factors of Production| P
-
-    %% Box Colors
-    style GM fill:#e8f0fe,stroke:#1a73e8,color:#000
-    style FM fill:#e8f0fe,stroke:#1a73e8,color:#000
-    style P fill:#e6f4ea,stroke:#137333,color:#000
-    style C fill:#e6f4ea,stroke:#137333,color:#000
-
-    %% Arrow Colors (Green for Money, Orange for Real Flow)
-    linkStyle 0,1,2,3 stroke:#137333,stroke-width:2px
-    linkStyle 4,5,6,7 stroke:#e37400,stroke-width:2px
+    %% Custom Box Colors (Blue Consumer, Red Producer, Gray Markets)
+    style C fill:#cfe2ff,stroke:#0d6efd,color:#000,stroke-width:2px
+    style P fill:#f8d7da,stroke:#dc3545,color:#000,stroke-width:2px
+    style PM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
+    style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 ```
 
 
