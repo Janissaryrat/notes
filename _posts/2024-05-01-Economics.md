@@ -19,34 +19,26 @@ An Introduction
 2. How to produce
 3. Who consumes
 
-### Price Mechanism
-> In market economy, market price efficiently allocates resources.
-
-
-```
-Rationing: Price rations scare resources (Shortage and Surplus)
-Signaling: Price signals where resources are needed
-Incentives: Consumer choices reveals their demand to producers via prices
-```
+> In market economy, we rely on **market institutions** to determine the above questions (but there can be government intervention)
 
 ### Types of Resources
 - The 4 factors of production are
 ```mermaid
 flowchart TD
     %% Column 1: Land
-    subgraph C1 [ ]
+    subgraph C1[" "]
         direction TB
         LAND["<b>Land (Natural Resources)</b>"]
     end
 
     %% Column 2: Labor
-    subgraph C2 [ ]
+    subgraph C2[" "]
         direction TB
         LABOR["<b>Labor (L)</b>"]
     end
 
     %% Column 3: Capital + Description directly below it
-    subgraph C3 [ ]
+    subgraph C3[" "]
         direction TB
         CAPITAL["<b>Capital (K)</b>"]
         CAP_DESC["- Physical Capital (machinery)<br>- Human Capital (Skill, Knowledge)"]
@@ -54,12 +46,15 @@ flowchart TD
     end
 
     %% Column 4: Entrepreneur
-    subgraph C4 [ ]
+    subgraph C4[" "]
         direction TB
         ENT["<b>Entrepreneur</b>"]
     end
 
-    %% Hide the outer subgraph frames so only your 4 colored boxes show
+    %% Force exact Left-to-Right order: Land -> Labor -> Capital -> Entrepreneur
+    C1 ~~~ C2 ~~~ C3 ~~~ C4
+
+    %% Hide the outer subgraph frames and blank titles
     style C1 fill:none,stroke:none
     style C2 fill:none,stroke:none
     style C3 fill:none,stroke:none
@@ -73,6 +68,17 @@ flowchart TD
 
     %% Subtle dashed box for Capital's description
     style CAP_DESC fill:#f8f9fa,stroke:#0d6efd,stroke-dasharray: 4 4,color:#000,text-align:left
+```
+
+
+### Price Mechanism
+> In market economy, market price efficiently allocates resources.
+
+
+```
+Rationing: Price rations scare resources (Shortage and Surplus)
+Signaling: Price signals where resources are needed
+Incentives: Consumer choices reveals their demand to producers via prices
 ```
 
 
