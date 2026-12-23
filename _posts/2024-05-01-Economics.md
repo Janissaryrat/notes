@@ -29,17 +29,20 @@ Incentives: Consumer choices reveals their demand to producers via prices
 ### Circular Flow Model
 ```mermaid
 flowchart TD
-    %% Top, Left, Right, Bottom Layout
+    %% 4 Nodes
     PM[<b>Product Market</b>]
     C[<b>Consumer / Households</b>]
     P[<b>Producer / Firms</b>]
     FM[<b>Factor Market</b>]
 
-    %% Double-sided arrows connecting the 4 sectors
-    C <-->|Spending \$ / Goods & Services| PM
+    %% Invisible vertical spine to lock Top & Bottom into exact alignment
+    PM ~~~ FM
+
+    %% Double-sided arrows around the perimeter
+    PM <-->|Spending \$ / Goods & Services| C
     PM <-->|Revenue \$ / Goods & Services| P
-    P <-->|Wages, Rent, Profit \$ / Factors of Production| FM
-    FM <-->|Income \$ / Land, Labor, Capital| C
+    C <-->|Income \$ / Land, Labor, Capital| FM
+    P <-->|Wages, Rent, Profit \$ / Factors| FM
 
     %% Custom Box Colors (Blue Consumer, Red Producer, Gray Markets)
     style C fill:#cfe2ff,stroke:#0d6efd,color:#000,stroke-width:2px
@@ -47,6 +50,8 @@ flowchart TD
     style PM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
     style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 ```
+
+
 
 
 
