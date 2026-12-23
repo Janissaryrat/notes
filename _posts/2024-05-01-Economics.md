@@ -20,11 +20,12 @@ An Introduction
 3. Who consumes
 
 ### Price Mechanism
-> In market economy, market price allocates the market resources.
-‘’’
-Rationing
-‘’’
-
+> In market economy, market price efficiently allocates resources.
+```
+$Rationing$: Price rations scare resources (Shortage and Surplus)
+$Signaling$: Price signals where resources are needed
+$Incentives$:
+```
 ### Circular Flow Model
 
 
