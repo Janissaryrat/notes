@@ -168,10 +168,10 @@ flowchart TD
 ## Market Failure
 Instances when market equilibrium does not result in social optimal efficiency.
 ### Public Good
-|Excludable|Non-Excludable|
+||Excludable|Non-Excludable|
 |:-:|:-:|:-:|
-|Rivas|**Private Goods**|**Common Goods**|
-|Non-Rival|**Club Goods**| **Public Goods** |
+|**Rivas**|<span style="color: lightblue;">**Private Goods**</span>|Common Goods|
+|**Non-Rival**|Club Goods|<span style="color: orange;">**Public Goods**</span>|
 
 # Macroeconomics
 
