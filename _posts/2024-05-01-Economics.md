@@ -202,12 +202,13 @@ flowchart TD
 
 ## Economic Indicators
 ### GDP
-- **GDP**, or Gross Domestic Product, assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
- - <span style="color: blue;">Expenditure Approach</span>: sum up all spending
+**GDP**
+- Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
+ - <span style="color: blue;">Expenditure Approach</span>:
 
 $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
- - Income Appraoch: sum up all income
+ - Income Appraoch:
 
 $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
 
