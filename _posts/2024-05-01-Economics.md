@@ -114,7 +114,7 @@ flowchart TD
     - Land, L, K, Technology is fixed in time period
     - All resources are used to produce
 ```
-> Bent outward ⇔ Increasing Opport. Cost / Constant Slope ⇔ Constant Opport. Cost
+> Bent outward ⇔ **Increasing Opport. Cost**, Constant Slope ⇔ **Constant Opport. Cost**
 
 
 
