@@ -184,6 +184,13 @@ flowchart TD
 |**Non-Rival** |**Club Goods** (Social Security)|<span style="color: orange;">**Public Goods**</span> (Public Educatin, Streetlight)|
 
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
+### Asymmetric Information
+**Moral Hazard**
+
+**Adverse selection**
+
+**Principal-Agent Proble**
+
 
 > ##### Solution
 >
