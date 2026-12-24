@@ -116,7 +116,7 @@ flowchart TD
 · All resources are used to produce
 ```
 
-![PPC1](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC_1.jpeg)
+![PPC_0](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC_0.jpeg)
 
 > From n → m is Econ. Development
 >
@@ -179,8 +179,11 @@ flowchart TD
     style EC2 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
 ```
 ### Long Run Cost
-### Perfect Competitio
-## Imperfect Competition
+## Market Structure
+### Perfect Competition
+### Monopoly
+### Monopolistic Competition
+### Oligopoly
 ## Factor Market
 ## Market Failure
 ### Externality
@@ -196,10 +199,16 @@ flowchart TD
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
 ### Asymmetric Information
 **Moral Hazard**
+- After transaction, behavior changes.
+> eg. Car drivers driving recklessly after getting insurance
 
 **Adverse selection**
+- When producer information > consumer information.
+> eg. *lemon markets* - Second hand cars (buyers don’t know about car quality and thus looks for cheap price, driving out seller with high quality car)
 
 **Principal-Agent Proble**
+- Third party possess the most information.
+- Interest misalignment.
 
 
 > ##### Solution
@@ -214,48 +223,38 @@ flowchart TD
 ### GDP
 
 **Injection and Leakages**
-- In addition to the Circular Flow Diagram, we can consider Injection and Leakages to economy.
+- In addition to the basic Circular Flow Model, there anre Injection and Leakages to economy.
 ```mermaid
-%%{init: {'flowchart': {'nodeSpacing': 25, 'rankSpacing': 80}}}%%
-flowchart TD
-    %% Row 1: Flat C + Flat I on the left -> Normal-height Saving on the right
-    subgraph ROW1[" "]
-        direction LR
-        subgraph CI_STACK[" "]
-            direction TB
-            C["<b>C</b>"]
-            I["<b>I</b>"]
-            C ~~~ I
-        end
-        SAV["<br><b>Saving</b><br><br>"]
-        C --> SAV
-        I --> SAV
+%%{init: {'flowchart': {'nodeSpacing': 20, 'rankSpacing': 110}}}%%
+flowchart LR
+    %% Left Column: 4 Stacked Boxes (Flat C & I, Normal-height G & Ex, all equal width)
+    subgraph LEFT[" "]
+        direction TB
+        C["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>C</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+        I["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>I</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+        G["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>G</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        EX["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Ex</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        C ~~~ I ~~~ G ~~~ EX
     end
 
-    %% Row 2: Normal-height G -> Normal-height Tax
-    subgraph ROW2[" "]
-        direction LR
-        G["<br><b>G</b><br><br>"]
-        TAX["<br><b>Tax</b><br><br>"]
-        G --> TAX
+    %% Right Column: 3 Stacked Boxes (All Normal-height and equal width)
+    subgraph RIGHT[" "]
+        direction TB
+        SAV["<br>&nbsp;&nbsp;&nbsp;&nbsp;<b>Saving</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        TAX["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Tax</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        IM["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Im</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        SAV ~~~ TAX ~~~ IM
     end
 
-    %% Row 3: Normal-height Ex -> Normal-height Im
-    subgraph ROW3[" "]
-        direction LR
-        EX["<br><b>Ex</b><br><br>"]
-        IM["<br><b>Im</b><br><br>"]
-        EX --> IM
-    end
+    %% Long uniform arrows bridging the wide gap between columns
+    C --> SAV
+    I --> SAV
+    G --> TAX
+    EX --> IM
 
-    %% Stack the 3 rows neatly from top to bottom
-    ROW1 ~~~ ROW2 ~~~ ROW3
-
-    %% Hide all outer row/stack frames
-    style ROW1 fill:none,stroke:none
-    style ROW2 fill:none,stroke:none
-    style ROW3 fill:none,stroke:none
-    style CI_STACK fill:none,stroke:none
+    %% Hide the outer column frames
+    style LEFT fill:none,stroke:none
+    style RIGHT fill:none,stroke:none
 
     %% Left Column Box Colors: Blue (C), Red (I), Green (G), Gray (Ex)
     style C fill:#cfe2ff,stroke:#0d6efd,stroke-width:2px,color:#000
@@ -268,7 +267,6 @@ flowchart TD
     style TAX fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
     style IM fill:#e9ecef,stroke:#6c757d,stroke-width:2px,color:#000
 ```
-
 
 **GDP**
 - Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
