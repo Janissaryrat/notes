@@ -314,10 +314,7 @@ $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{I
 ### GNP
 - Total domestic & foreign output claimed by a country’s residents.
 
-$$\begin{matrix}
-\mathrm{GNP} = \mathrm{GDP} + \mathrm{{\small Oversea \ Invest \ Income} } 
- \\  \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ - \mathrm{{\small Foreign \ Resident \ Income}} 
-\end{matrix}$$
+$$\mathrm{GNP} = \mathrm{GDP} + \mathrm{{\small Oversea \ Invest \ Income} } - \mathrm{{\small Foreign \ Resident \ Income}}$$
 
 ### GNI
 - Total money earned by a nation’s citizens and businesses unlimited to national borders.
