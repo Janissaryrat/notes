@@ -20,7 +20,17 @@ cover: /notes/assets/images/经济封面.jpeg
 2. How to produce
 3. Who consumes
 
-> In market economy, we rely on **market institutions** to determine the above questions (but there can be government intervention)
+
+**Price Mechanism**
+> In market economy, we rely on **market institutions** to determine the above questions (but there can be government intervention).
+> Market price efficiently allocates resources.
+
+
+```
+Rationing: Price rations scare resources (Shortage and Surplus)
+Signaling: Price signals where resources are needed
+Incentives: Consumer choices reveals their demand to producers via prices
+```
 
 **Types of Resources**
 - The 4 factors of production are
@@ -71,19 +81,8 @@ flowchart TD
 
 
 
-### Price Mechanism
-> In market economy, market price efficiently allocates resources.
 
-
-```
-Rationing: Price rations scare resources (Shortage and Surplus)
-Signaling: Price signals where resources are needed
-Incentives: Consumer choices reveals their demand to producers via prices
-```
-
-
-
-### Circular Flow Model: Basics
+### Circular Flow Model
 ```mermaid
 flowchart TD
     %% 4 Nodes
@@ -108,7 +107,8 @@ flowchart TD
     style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 ```
 ### PPC and Trade
-- **PPP** (Production Possibility Curve/Frontier) illustrates trade-off between 2 choices due to resource constraints (Scarcity). There can be **Increasing Opportunity Cost** PPC (Bent Outward), and **Constant Opportunity Cost** PPC (Constant Slope).
+**PPC**
+- PPC (Production Possibility Curve/Frontier) illustrates trade-off between 2 choices due to resource constraints (Scarcity). There can be **Increasing Opportunity Cost** PPC (Bent Outward), and **Constant Opportunity Cost** PPC (Constant Slope).
 - Model Assumptions:
 ```
 · Economy only produces 2 goods
@@ -124,20 +124,22 @@ flowchart TD
 
 - Shifters of PPC are
     - ΔResource Quality/Quantity, Technology
+
 **Comparative Advantage and Trade**
-- The party with a **Comparative Advantage** is able to produce a good at a lower Opportunity Cost (“*sacrifice less potential production of another good*”).
+- The party with a **Comparative Advantage** is able to produce a good at a lower Opportunity Cost (“*sacrifice less potential production of another good*”). 2 Parties may specialize in goods of comparative advantage and engage trade to move to an unattainable point outside of **PPC**.
 - A **Terms of Trade** between the trade-off ratio of the 2 parties can be mutually beneficial.
 
-> ***** Comparative Advantage via amount of Time
+![PPC_2](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC_2.jpeg)
+
+> ***** Comparative Advantage via given Time
 >
-> If the 2-way table provides information on time required to produce same units of good instead of quantity produced in same amount of time, swap the numerical value of the 2 columns.
+> If the 2-way table provides information on time required to produce same units of good instead of quantity produced in same amount of time, swap the numerical value of the 2 columns and proceed.
 
 
 ## Product Market: Basics
 ## Consumer Choice
 ### Diminishing Marginal Utility
 ### Indifference Curve
-### Utility Maximization Rule
 ### Substitution & Income Effect
 ## Cost and Production
 ### Isoquant Curve
@@ -214,38 +216,46 @@ flowchart TD
 **Injection and Leakages**
 - In addition to the Circular Flow Diagram, we can consider Injection and Leakages to economy.
 ```mermaid
-%%{init: {'flowchart': {'nodeSpacing': 55, 'rankSpacing': 75}}}%%
-flowchart LR
-    %% Left Column: 4 Vertical Boxes (Top to Bottom: C, I, G, Ex)
-    subgraph LEFT[" "]
-        direction TB
-        C["<br><b>C</b><br><br>"]
-        I["<br><b>I</b><br><br>"]
-        G["<br><b>G</b><br><br>"]
-        EX["<br><b>Ex</b><br><br>"]
-        C ~~~ I ~~~ G ~~~ EX
-    end
-
-    %% Right Column: 3 Vertical Boxes (Top to Bottom: Saving, Tax, Im)
-    subgraph RIGHT[" "]
-        direction TB
+%%{init: {'flowchart': {'nodeSpacing': 25, 'rankSpacing': 80}}}%%
+flowchart TD
+    %% Row 1: Flat C + Flat I on the left -> Normal-height Saving on the right
+    subgraph ROW1[" "]
+        direction LR
+        subgraph CI_STACK[" "]
+            direction TB
+            C["<b>C</b>"]
+            I["<b>I</b>"]
+            C ~~~ I
+        end
         SAV["<br><b>Saving</b><br><br>"]
-        TAX["<br><b>Tax</b><br><br>"]
-        IM["<br><b>Im</b><br><br>"]
-        SAV ~~~ TAX ~~~ IM
+        C --> SAV
+        I --> SAV
     end
 
-    %% Two separate one-way arrows from C and I pointing directly to Saving
-    C --> SAV
-    I --> SAV
+    %% Row 2: Normal-height G -> Normal-height Tax
+    subgraph ROW2[" "]
+        direction LR
+        G["<br><b>G</b><br><br>"]
+        TAX["<br><b>Tax</b><br><br>"]
+        G --> TAX
+    end
 
-    %% Direct one-way arrows for G -> Tax and Ex -> Im
-    G --> TAX
-    EX --> IM
+    %% Row 3: Normal-height Ex -> Normal-height Im
+    subgraph ROW3[" "]
+        direction LR
+        EX["<br><b>Ex</b><br><br>"]
+        IM["<br><b>Im</b><br><br>"]
+        EX --> IM
+    end
 
-    %% Hide the outer column frames
-    style LEFT fill:none,stroke:none
-    style RIGHT fill:none,stroke:none
+    %% Stack the 3 rows neatly from top to bottom
+    ROW1 ~~~ ROW2 ~~~ ROW3
+
+    %% Hide all outer row/stack frames
+    style ROW1 fill:none,stroke:none
+    style ROW2 fill:none,stroke:none
+    style ROW3 fill:none,stroke:none
+    style CI_STACK fill:none,stroke:none
 
     %% Left Column Box Colors: Blue (C), Red (I), Green (G), Gray (Ex)
     style C fill:#cfe2ff,stroke:#0d6efd,stroke-width:2px,color:#000
