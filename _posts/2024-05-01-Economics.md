@@ -185,19 +185,19 @@ flowchart TD
 ```
 ### Long Run Cost
 **Economies of Scale**
-- ${\color{Red}\mathrm{ATC}}$ of production drops despite $\mathrm{TC}$ rises. Now consider a basic production function:
+- ${\color{Red}\mathrm{ATC}}$ of production drops despite $\mathrm{TC}$ rises. Consider a production function:
 
 $$Y = f(L, K)$$
 
-    - **Economies of Scale** occurs due to mass production technique
+> **Economies of Scale** occurs due to mass production technique
 
 $$3Y = f(2L, 2K)$$
 
-    - **Constant Return to Scale** then occurs
+> **Constant Return to Scale** then occurs
 
 $$6Y = f(4L, 4K)$$
 
-    - **Diseconomies of Scale** occurs due to management cost
+> **Diseconomies of Scale** occurs due to management cost
 
 $$9Y = f(11L, 11K)$$
 
@@ -300,7 +300,7 @@ flowchart LR
 
 
 **GDP**
-- Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
+- Total market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Model**, we have 3 equivalent ways of computing GDP:
  - <span style="color: blue;">Expenditure Approach</span>:
 
 $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
@@ -311,7 +311,11 @@ $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{I
 
  - Value-Added Approach: Sum up values added to each stage of production of goods&services.
 
+**GNP**
+- Total domestic & foreign output claimed by a country’s residents.
 
+**GNI**
+- Total money earned by a nation’s citizens and businesses unlimited to national borders.
 
 ## Aggregate Model
 ## Financial Sector
