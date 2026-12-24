@@ -122,7 +122,7 @@ flowchart TD
 >
 > From $\mathrm{PPC_1}$ to $\mathrm{PPC_2}$ is Econ. Growth (Capacity ↑)
 
-- Shifters of PPC are
+- Shifters of PPC are ΔResource Quality/Quantity, Technology
 
 
 
