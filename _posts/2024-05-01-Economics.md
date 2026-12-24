@@ -204,6 +204,7 @@ flowchart TD
 ### GDP
 
 **Circular Flow Diagram** (Revised)
+-
 **GDP**
 - Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
  - <span style="color: blue;">Expenditure Approach</span>:
