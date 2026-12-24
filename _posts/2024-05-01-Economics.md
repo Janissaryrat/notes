@@ -125,6 +125,8 @@ flowchart TD
 - Shifters of PPC are
     - ΔResource Quality/Quantity, Technology
 
+$$\mathrm{Per \ Unit \ Opportunity \ Cost} = \frac{\mathrm{Opport. \ Cost} }{\Delta \mathrm{Units \ gained}}$$
+
 **Comparative Advantage and Trade**
 - The party with a **Comparative Advantage** is able to produce a good at a lower Opportunity Cost (“*sacrifice less potential production of another good*”). 2 Parties may specialize in goods of comparative advantage and engage trade to move to an unattainable point outside of **PPC**.
 - A **Terms of Trade** between the trade-off ratio of the 2 parties can be mutually beneficial.
@@ -205,18 +207,17 @@ flowchart TD
 {: .block-tip }
 
 ### Asymmetric Information
+
 **Moral Hazard**
 - After transaction, behavior changes.
 > eg. Car drivers driving recklessly after getting insurance
 
 **Adverse Selection**
 - When producer information > consumer information.
-> eg. *lemon markets* - Second hand cars (buyers don’t know about car quality and thus looks for cheap price, driving out seller with high quality car)
+> eg. *lemon markets* - Second hand cars (Since buyers don’t know about car quality, they looks for cheap priced cars, driving out sellers with high quality car)
 
 **Principal-Agent Problem**
-- Third party possess the most information.
-- Interest misalignment.
-
+- Third party possess the most information, accompanied with incentive misalignment.
 
 # Macroeconomics
 
