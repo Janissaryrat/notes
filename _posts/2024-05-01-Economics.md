@@ -185,23 +185,24 @@ flowchart TD
 ```
 ### Long Run Cost
 **Economies of Scale**
-- ${\color{Red}\mathrm{ATC}}$ of production drops despite \mathrm{TC} rises. Now consider a basic production function:
+- ${\color{Red}\mathrm{ATC}}$ of production drops despite $\mathrm{TC}$ rises. Now consider a basic production function:
 
 $$Y = f(L, K)$$
 
-- **Economies of Scale** occurs due to mass production technique
+    - **Economies of Scale** occurs due to mass production technique
 
 $$3Y = f(2L, 2K)$$
 
-- **Constant Return to Scale** then occurs
+    - **Constant Return to Scale** then occurs
 
 $$6Y = f(4L, 4K)$$
 
-- **Diseconomies of Scale** occurs due to management cost
+    - **Diseconomies of Scale** occurs due to management cost
 
 $$9Y = f(11L, 11K)$$
 
-**Long Run ATC**
+**LRATC**
+- Long Run trend of ${\color{Red}\mathrm{ATC}}$ as production increases.
 
 **Economies of Scope**
 - 2 firms from 2 industries merging may lower ${\color{Red}\mathrm{ATC}}$.
