@@ -4,5 +4,5 @@ title: Home
 permalink: /
 ---
 
-# There exist some notes here
-Archive of miscellaneous note contents.
+# archive
+There exists some notes here.
