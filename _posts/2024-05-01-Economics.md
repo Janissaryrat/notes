@@ -217,9 +217,6 @@ flowchart LR
         C ~~~ I ~~~ G ~~~ EX
     end
 
-    %% Zero-size invisible junction point where C and I merge seamlessly
-    J(( ))
-
     %% Right Column: 3 Vertical Boxes (Top to Bottom: Saving, Tax, Im)
     subgraph RIGHT[" "]
         direction TB
@@ -229,19 +226,17 @@ flowchart LR
         SAV ~~~ TAX ~~~ IM
     end
 
-    %% C and I merge cleanly at invisible junction J, then single arrow points to Saving
-    C --- J
-    I --- J
-    J --> SAV
+    %% Two separate one-way arrows from C and I pointing directly to Saving
+    C --> SAV
+    I --> SAV
 
     %% Direct one-way arrows for G -> Tax and Ex -> Im
     G --> TAX
     EX --> IM
 
-    %% Hide the outer column frames and make the junction dot completely invisible
+    %% Hide the outer column frames
     style LEFT fill:none,stroke:none
     style RIGHT fill:none,stroke:none
-    style J fill:none,stroke:none,width:0px,height:0px
 
     %% Left Column Box Colors: Blue (C), Red (I), Green (G), Gray (Ex)
     style C fill:#cfe2ff,stroke:#0d6efd,stroke-width:2px,color:#000
@@ -254,6 +249,7 @@ flowchart LR
     style TAX fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
     style IM fill:#e9ecef,stroke:#6c757d,stroke-width:2px,color:#000
 ```
+
 
 **GDP**
 - Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
