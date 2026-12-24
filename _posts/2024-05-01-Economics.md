@@ -203,8 +203,59 @@ flowchart TD
 ## Economic Indicators
 ### GDP
 
-**Circular Flow Diagram** (Revised)
--
+**Injection and Leakages**
+```mermaid
+flowchart LR
+    %% Left Column: 4 Vertical Boxes (Top to Bottom: C, I, G, Ex)
+    subgraph LEFT[" "]
+        direction TB
+        C["<b>C</b>"]
+        I["<b>I</b>"]
+        G["<b>G</b>"]
+        EX["<b>Ex</b>"]
+        C ~~~ I ~~~ G ~~~ EX
+    end
+
+    %% Tiny junction node where C and I merge into one stem
+    J(( ))
+
+    %% Right Column: 3 Vertical Boxes (Top to Bottom: Saving, Tax, Im)
+    subgraph RIGHT[" "]
+        direction TB
+        SAV["<b>Saving</b>"]
+        TAX["<b>Tax</b>"]
+        IM["<b>Im</b>"]
+        SAV ~~~ TAX ~~~ IM
+    end
+
+    %% C and I join at junction J, then a single arrow points to Saving
+    C --- J
+    I --- J
+    J --> SAV
+
+    %% Direct one-way arrows for G -> Tax and Ex -> Im
+    G --> TAX
+    EX --> IM
+
+    %% Hide the outer column frames
+    style LEFT fill:none,stroke:none
+    style RIGHT fill:none,stroke:none
+
+    %% Shrink the junction dot so the lines merge seamlessly into one stem
+    style J fill:#333,stroke:#333,width:4px,height:4px
+
+    %% Left Column Box Colors: Blue (C), Red (I), Green (G), Gray (Ex)
+    style C fill:#cfe2ff,stroke:#0d6efd,stroke-width:2px,color:#000
+    style I fill:#f8d7da,stroke:#dc3545,stroke-width:2px,color:#000
+    style G fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
+    style EX fill:#e9ecef,stroke:#6c757d,stroke-width:2px,color:#000
+
+    %% Right Column Box Colors: Gray (Saving), Green (Tax), Gray (Im)
+    style SAV fill:#e9ecef,stroke:#6c757d,stroke-width:2px,color:#000
+    style TAX fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
+    style IM fill:#e9ecef,stroke:#6c757d,stroke-width:2px,color:#000
+```
+
 **GDP**
 - Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
  - <span style="color: blue;">Expenditure Approach</span>:
