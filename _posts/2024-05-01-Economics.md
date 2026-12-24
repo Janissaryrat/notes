@@ -11,7 +11,7 @@ An Introduction
 # Microeconomics
 - Note it is important to draw the distinction between **Positive** Economics (factual descriptive grasp of the situation) and **Normative** Economics (provide prescriptive value judgements to policy or actions).
 
-## The Basics
+## Basic Concepts
 ### Scarcity
 - **Scarcity** describes the inherent contradiction between unlimited wants and limited resources.
 - We use **Opportunity Cost** to describe the next best option that is loss as trade-off of a choice.
@@ -199,7 +199,7 @@ $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{I
 
 
 
-## AD-AS Model
+## Aggregate Model
 ## Financial Sector
-## IS-LM Model
-## International Transactions
+## Keynesian Model
+## International Trade
