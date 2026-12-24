@@ -119,7 +119,8 @@ flowchart TD
 ![PPC1](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC_1.jpeg)
 
 > From n → m is Econ. Development
-> From $\mathrm{PPC_1}$ to $ \mathrm{PPC_2} $ is Econ. Growth (Capacity ↑)
+>
+> From $\mathrm{PPC_1}$ to $\mathrm{PPC_2}$ is Econ. Growth (Capacity ↑)
 
 - Shifters of PPC are
 
