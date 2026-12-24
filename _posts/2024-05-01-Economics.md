@@ -205,30 +205,31 @@ flowchart TD
 
 **Injection and Leakages**
 ```mermaid
+%%{init: {'flowchart': {'nodeSpacing': 55, 'rankSpacing': 75}}}%%
 flowchart LR
     %% Left Column: 4 Vertical Boxes (Top to Bottom: C, I, G, Ex)
     subgraph LEFT[" "]
         direction TB
-        C["<b>C</b>"]
-        I["<b>I</b>"]
-        G["<b>G</b>"]
-        EX["<b>Ex</b>"]
+        C["<br><b>C</b><br><br>"]
+        I["<br><b>I</b><br><br>"]
+        G["<br><b>G</b><br><br>"]
+        EX["<br><b>Ex</b><br><br>"]
         C ~~~ I ~~~ G ~~~ EX
     end
 
-    %% Tiny junction node where C and I merge into one stem
+    %% Zero-size invisible junction point where C and I merge seamlessly
     J(( ))
 
     %% Right Column: 3 Vertical Boxes (Top to Bottom: Saving, Tax, Im)
     subgraph RIGHT[" "]
         direction TB
-        SAV["<b>Saving</b>"]
-        TAX["<b>Tax</b>"]
-        IM["<b>Im</b>"]
+        SAV["<br><b>Saving</b><br><br>"]
+        TAX["<br><b>Tax</b><br><br>"]
+        IM["<br><b>Im</b><br><br>"]
         SAV ~~~ TAX ~~~ IM
     end
 
-    %% C and I join at junction J, then a single arrow points to Saving
+    %% C and I merge cleanly at invisible junction J, then single arrow points to Saving
     C --- J
     I --- J
     J --> SAV
@@ -237,12 +238,10 @@ flowchart LR
     G --> TAX
     EX --> IM
 
-    %% Hide the outer column frames
+    %% Hide the outer column frames and make the junction dot completely invisible
     style LEFT fill:none,stroke:none
     style RIGHT fill:none,stroke:none
-
-    %% Shrink the junction dot so the lines merge seamlessly into one stem
-    style J fill:#333,stroke:#333,width:4px,height:4px
+    style J fill:none,stroke:none,width:0px,height:0px
 
     %% Left Column Box Colors: Blue (C), Red (I), Green (G), Gray (Ex)
     style C fill:#cfe2ff,stroke:#0d6efd,stroke-width:2px,color:#000
