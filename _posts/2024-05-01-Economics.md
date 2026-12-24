@@ -115,7 +115,9 @@ flowchart TD
 · Land, L, K, Technology is fixed in time period
 · All resources are used to produce
 ```
+
 ![PPC1]({{ site.baseurl }}/assets/images/PPC1.jpeg)
+
 - Shifters of PPC are
 
 
