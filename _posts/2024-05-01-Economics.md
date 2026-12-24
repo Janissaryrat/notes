@@ -133,14 +133,17 @@ $$\mathrm{Per \ Unit \ Opportunity \ Cost} = \frac{\mathrm{Opport. \ Cost} }{\De
 
 ![PPC_2](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC_2.jpeg)
 
-> ***** Comparative Advantage via given Time
+> $$$$$ Comparative Advantage via given Time
 >
 > If the 2-way table provides information on time required to produce same units of good instead of quantity produced in same amount of time, swap the numerical value of the 2 columns and proceed.
 
 
 ## Product Market: Basics
 ## Consumer Choice
+*Rational People Think at the Margin*
 ### Diminishing Marginal Utility
+- Opportunity Cost = Explicit Cost + Implicit Cost
+
 ### Indifference Curve
 ### Substitution & Income Effect
 ## Cost and Production
@@ -185,7 +188,7 @@ flowchart TD
 ### Perfect Competition
 ### Monopoly
 ### Monopolistic Competition
-### Oligopoly
+### Oligopoly and Game Theory
 ## Factor Market
 ## Market Failure
 ### Externality
