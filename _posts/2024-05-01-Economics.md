@@ -130,8 +130,9 @@ flowchart TD
 
 ## Product Market: Basics
 ## Consumer Choice
-### Marginal Analysis
+### Diminishing Marginal Utility
 ### Indifference Curve
+### Utility Maximization Rule
 ### Substitution & Income Effect
 ## Cost and Production
 ### Isoquant Curve
