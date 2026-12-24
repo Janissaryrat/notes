@@ -111,11 +111,11 @@ flowchart TD
 - **PPP** (Production Possibility Curve/Frontier) illustrates trade-off between 2 choices due to resource constraints (Scarcity). There can be **Increasing Opportunity Cost** PPC (Bent Outward), and **Constant Opportunity Cost** PPC (Constant Slope).
 - Model Assumptions:
 ```
-    - Economy only produces 2 goods
-    - Land, L, K, Technology is fixed in time period
-    - All resources are used to produce
+· Economy only produces 2 goods
+· Land, L, K, Technology is fixed in time period
+· All resources are used to produce
 ```
-![PPC1](assets/images/PPC1.jpeg)
+![PPC1]({{ '/assets/images/PPC1.jpeg' | relative_url }})
 - Shifters of PPC are
 
 
