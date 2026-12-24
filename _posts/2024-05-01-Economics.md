@@ -108,8 +108,7 @@ flowchart TD
     style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 ```
 ### PPC
-- **PPP** (Production Possibility Curve/Frontier) illustrates trade-off between 2 choices due to resource constraints (Scarcity).
-- Assumptions:
+- **PPP** (Production Possibility Curve/Frontier) illustrates trade-off between 2 choices due to resource constraints (Scarcity). Assumptions:
 ```
     - Economy only produces 2 goods
     - Land, L, K, Technology is fixed in time period
