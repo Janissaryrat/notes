@@ -204,6 +204,7 @@ flowchart TD
 ### GDP
 
 **Injection and Leakages**
+- In addition to the Circular Flow Diagram, we can consider Injection and Leakages to economy.
 ```mermaid
 %%{init: {'flowchart': {'nodeSpacing': 55, 'rankSpacing': 75}}}%%
 flowchart LR
