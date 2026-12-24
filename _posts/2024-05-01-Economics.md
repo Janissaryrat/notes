@@ -311,11 +311,18 @@ $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{I
 
  - Value-Added Approach: Sum up values added to each stage of production of goods&services.
 
-**GNP**
+### GNP
 - Total domestic & foreign output claimed by a country’s residents.
 
-**GNI**
+$$\begin{matrix}
+\mathrm{GNP} = \mathrm{GDP} + \mathrm{{\small Oversea \ Invest \ Income} } 
+ \\  \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ - \mathrm{{\small Foreign \ Resident \ Income}} 
+\end{matrix}$$
+
+### GNI
 - Total money earned by a nation’s citizens and businesses unlimited to national borders.
+
+$$\mathrm{GNI} = \mathrm{GDP} + \mathrm{{\small Oversea \ Income \ Sources} }$$
 
 ## Aggregate Model
 ## Financial Sector
