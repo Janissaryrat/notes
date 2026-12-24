@@ -6,4 +6,4 @@ category: Jekyll
 layout: post
 ---
 
-This is an draft page.
+I think at where I am not, therefore I am where I am not thinking.
