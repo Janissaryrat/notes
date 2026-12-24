@@ -7,4 +7,3 @@ permalink: /
 # There exist some notes.
 Archive of miscellaneous note contents.
 
-<!-- trigger Pages rebuild -->
