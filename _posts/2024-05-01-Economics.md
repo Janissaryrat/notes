@@ -110,11 +110,12 @@ flowchart TD
 ### PPC
 - **PPP** (Production Possibility Curve/Frontier) illustrates the trade-off between 2 choices caused by resource constraints (**Scarcity**).
 - Assumptions:
-```
-1 - Economy only produces 2 goods
-2 - Land, L, K, Technology is fixed in time period
-3 - All resources are used to produce
-```
+    - Economy only produces 2 goods
+    - Land, L, K, Technology is fixed in time period
+    - All resources are used to produce
+  ```
+  Bent outward ⇔ Increasing Opport. Cost, Constant Slope ⇔ Constant Opport. Cost
+  ```
 
 
 ## Product Market: Basics
@@ -191,11 +192,11 @@ flowchart TD
 
    $$ \mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx $$
 
-- <span style="color: lightred;">Income Approach</span>: sum up all income
+    - <span style="color: lightred;">Income Approach</span>: sum up all income
 
 $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
 
-- <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
+    - <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
 
 
 
