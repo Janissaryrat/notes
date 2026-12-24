@@ -197,19 +197,6 @@ flowchart TD
 |**Non-Rival** |**Club Goods** (Social Security)|<span style="color: orange;">**Public Goods**</span> (Public Educatin, Streetlight)|
 
 - **Free Rider Problem**: Free-riders prevents firms from earning profit, resulting in underproduction of public goods&services
-### Asymmetric Information
-**Moral Hazard**
-- After transaction, behavior changes.
-> eg. Car drivers driving recklessly after getting insurance
-
-**Adverse selection**
-- When producer information > consumer information.
-> eg. *lemon markets* - Second hand cars (buyers don’t know about car quality and thus looks for cheap price, driving out seller with high quality car)
-
-**Principal-Agent Proble**
-- Third party possess the most information.
-- Interest misalignment.
-
 
 > ##### Solution
 >
@@ -217,36 +204,51 @@ flowchart TD
 > 2. Government provide Public Hoods (fund via tax)
 {: .block-tip }
 
+### Asymmetric Information
+**Moral Hazard**
+- After transaction, behavior changes.
+> eg. Car drivers driving recklessly after getting insurance
+
+**Adverse Selection**
+- When producer information > consumer information.
+> eg. *lemon markets* - Second hand cars (buyers don’t know about car quality and thus looks for cheap price, driving out seller with high quality car)
+
+**Principal-Agent Problem**
+- Third party possess the most information.
+- Interest misalignment.
+
+
 # Macroeconomics
 
 ## Economic Indicators
 ### GDP
 
 **Injection and Leakages**
-- In addition to the basic Circular Flow Model, there anre Injection and Leakages to economy.
+- In addition to the basic circular flow, there are injections and leakages to the economy.
+
 ```mermaid
-%%{init: {'flowchart': {'nodeSpacing': 20, 'rankSpacing': 110}}}%%
+%%{init: {'flowchart': {'nodeSpacing': 12, 'rankSpacing': 110}}}%%
 flowchart LR
-    %% Left Column: 4 Stacked Boxes (Flat C & I, Normal-height G & Ex, all equal width)
+    %% Left Column: Compact Stack (Flat C above Flat I with small gap, then Normal G and Ex)
     subgraph LEFT[" "]
         direction TB
         C["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>C</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
         I["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>I</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-        G["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>G</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
-        EX["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Ex</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        G["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>G</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>"]
+        EX["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Ex</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>"]
         C ~~~ I ~~~ G ~~~ EX
     end
 
-    %% Right Column: 3 Stacked Boxes (All Normal-height and equal width)
+    %% Right Column: Compact Stack (Normal Saving, Tax, Im)
     subgraph RIGHT[" "]
         direction TB
-        SAV["<br>&nbsp;&nbsp;&nbsp;&nbsp;<b>Saving</b>&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
-        TAX["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Tax</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
-        IM["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Im</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>"]
+        SAV["<br>&nbsp;&nbsp;&nbsp;&nbsp;<b>Saving</b>&nbsp;&nbsp;&nbsp;&nbsp;<br>"]
+        TAX["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Tax</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>"]
+        IM["<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Im</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>"]
         SAV ~~~ TAX ~~~ IM
     end
 
-    %% Long uniform arrows bridging the wide gap between columns
+    %% Long horizontal arrows bridging the gap between columns
     C --> SAV
     I --> SAV
     G --> TAX
@@ -267,6 +269,8 @@ flowchart LR
     style TAX fill:#d1e7dd,stroke:#198754,stroke-width:2px,color:#000
     style IM fill:#e9ecef,stroke:#6c757d,stroke-width:2px,color:#000
 ```
+
+
 
 **GDP**
 - Gross Domestic Product (GDP) assesses the market value of all final goods&services reduced within a country in a given period of time (i.e. a year). By the **Circular Flow Diagram**, we have 3 equivalent ways of computing GDP:
