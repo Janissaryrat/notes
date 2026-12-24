@@ -207,11 +207,11 @@ flowchart TD
 
 $$\mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx$$
 
-    - <span style="color: lightred;">Income Approach</span>: sum up all income
+    - Income Appraoch: sum up all income
 
 $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
 
-    - <span style="color: purple;">Value-Added Approach</span>: Sum up values added to each stage of production of goods&services.
+    - Value-Added Approach: Sum up values added to each stage of production of goods&services.
 
 
 
