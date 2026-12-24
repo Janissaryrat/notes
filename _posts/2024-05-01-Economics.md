@@ -133,7 +133,7 @@ $$\mathrm{Per \ Unit \ Opportunity \ Cost} = \frac{\mathrm{Opport. \ Cost} }{\De
 
 ![PPC_2](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC_2.jpeg)
 
-> $$$$$ Comparative Advantage via given Time
+> **Comparative Advantage via given Time**
 >
 > If the 2-way table provides information on time required to produce same units of good instead of quantity produced in same amount of time, swap the numerical value of the 2 columns and proceed.
 
@@ -184,6 +184,28 @@ flowchart TD
     style EC2 fill:#f1aeb5,stroke:#b02a37,stroke-width:2px,color:#000
 ```
 ### Long Run Cost
+**Economies of Scale**
+- ${\color{Red}\mathrm{ATC}}$ of production drops despite \mathrm{TC} rises. Now consider a basic production function:
+
+$$Y = f(L, K)$$
+
+- **Economies of Scale** occurs due to mass production technique
+
+$$3Y = f(2L, 2K)$$
+
+- **Constant Return to Scale** then occurs
+
+$$6Y = f(4L, 4K)$$
+
+- **Diseconomies of Scale** occurs due to management cost
+
+$$9Y = f(11L, 11K)$$
+
+**Long Run ATC**
+
+**Economies of Scope**
+- 2 firms from 2 industries merging may lower ${\color{Red}\mathrm{ATC}}$.
+
 ## Market Structure
 ### Perfect Competition
 ### Monopoly
