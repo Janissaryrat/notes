@@ -22,7 +22,7 @@ cover: /notes/assets/images/经济封面.jpeg
 
 > In market economy, we rely on **market institutions** to determine the above questions (but there can be government intervention)
 
-### Types of Resources
+**Types of Resources**
 - The 4 factors of production are
 ```mermaid
 flowchart TD
@@ -107,7 +107,7 @@ flowchart TD
     style PM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
     style FM fill:#e9ecef,stroke:#6c757d,color:#000,stroke-width:2px
 ```
-### PPC
+### PPC and Trade
 - **PPP** (Production Possibility Curve/Frontier) illustrates trade-off between 2 choices due to resource constraints (Scarcity). There can be **Increasing Opportunity Cost** PPC (Bent Outward), and **Constant Opportunity Cost** PPC (Constant Slope).
 - Model Assumptions:
 ```
@@ -124,8 +124,13 @@ flowchart TD
 
 - Shifters of PPC are
     - ΔResource Quality/Quantity, Technology
-### Comparative Advantage and Trade
+**Comparative Advantage and Trade**
+- The party with a **Comparative Advantage** is able to produce a good at a lower Opportunity Cost (“*sacrifice less potential production of another good*”).
+- A **Terms of Trade** between the trade-off ratio of the 2 parties can be mutually beneficial.
 
+> ***** Comparative Advantage via amount of Time
+>
+> If the 2-way table provides information on time required to produce same units of good instead of quantity produced in same amount of time, swap the numerical value of the 2 columns.
 
 
 ## Product Market: Basics
