@@ -191,7 +191,7 @@ flowchart TD
 
    $$ \mathrm{GDP} = {\color{Blue} C} + {\color{Red} I} + {\color{Green} G} + Nx $$
 
-x <span style="color: lightred;">Income Approach</span>: sum up all income
+- <span style="color: lightred;">Income Approach</span>: sum up all income
 
 $$\mathrm{GDP} = \mathrm{Rental \ Income} + \mathrm{Labor \ Income}  + \mathrm{Interest \ Income} + \mathrm{Profit}$$
 
