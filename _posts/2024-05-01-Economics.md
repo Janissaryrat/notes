@@ -6,7 +6,7 @@ category: Econ
 layout: post
 cover: /notes/assets/images/经济封面.jpeg
 ---
-An Introduction
+*An Introduction*
 
 # Microeconomics
 - Note it is important to draw the distinction between **Positive** Economics (factual descriptive grasp of the situation) and **Normative** Economics (provide prescriptive value judgements to policy or actions).
