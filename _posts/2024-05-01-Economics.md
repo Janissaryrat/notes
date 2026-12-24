@@ -116,7 +116,7 @@ flowchart TD
 · All resources are used to produce
 ```
 
-![PPC1]({{ site.baseurl }}/assets/images/PPC1.jpeg)
+![PPC1](https://raw.githubusercontent.com/Janissaryrat/notes/master/assets/images/PPC1.jpeg)
 
 - Shifters of PPC are
 
